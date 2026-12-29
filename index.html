@@ -1181,7 +1181,7 @@ SHEETS.backup=['백업·옮기기',b=>{
   b.append(mk('p',{textContent:'하트, 편지, 기억, 꾸미기를 파일 하나로 저장해요. 새 휴대폰이나 다른 주소에서 불러오면 그대로 이어져요.'}),out,pick,file,st,box,mk('p',{className:'note',textContent:'랭킹 참여는 옮겨지지 않으니 불러온 뒤 다시 참여해 주세요.'}))}];
 /* ───────── 개발자에게 메시지 ─────────
    Claude 페이지에서는 자동으로 저장됨. GitHub Pages에 올릴 때는 아래에 Firebase 값을 넣으면 됨 */
-const FEEDBACK={projectId:'',apiKey:'',collection:'mallang_feedback'};
+const FEEDBACK={projectId:'mallang-love',apiKey:'AIzaSyAvbysPKqWwxxR6P5KfT0kGgM4yHVK-950',collection:'mallang_feedback'};
 let authNow=null;
 async function fbAuth(){ // Firebase 익명 로그인. 가입 화면 없이 기기마다 번호를 하나 받음
   if(authNow&&authNow.exp>Date.now()+60000)return authNow;
